@@ -1,0 +1,11 @@
+data/
+__pycache__/
+*.py[cod]
+.venv/
+build/
+dist/
+*.spec
+*.exe
+.env
+.env.*
+Thumbs.db
