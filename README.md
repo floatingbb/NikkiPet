@@ -4,15 +4,22 @@ Windows 桌面上的换装小伙伴。拖动暖暖可以移动位置，滚轮调
 
 <img src="assets/rose.png" width="210" alt="内置套装「玫瑰与晨光」">
 
-## 第一次使用
+## Windows 便携版 v1.0.0
 
-目前仓库提供源码。GitHub 的 **Code → Download ZIP** 下载的是源码包，里面没有 `NikkiPet.exe`。如果你拿到的是源码，请按下方的[源码运行步骤](#从源码运行)操作。
+**[下载完整项目 ZIP（含 Windows x64 便携版）](https://github.com/floatingbb/NikkiPet/archive/refs/heads/main.zip)**
 
-如果你拿到的是 **Windows 便携版压缩包**，无需安装 Python。
+1. 将下载的项目 ZIP **全部解压**，进入 `NikkiPet-main → portable`。
+2. 双击 `Assemble.cmd`，看到 **Verified** 后按任意键关闭。它只在当前目录合并 14 个分卷并校验 SHA-256，不联网、不安装、不启动程序。也可以用 7-Zip 直接解压 `.zip.001`，所有分卷需放在同一目录。
+3. 将合并出的 `NikkiPet-v1.0.0-Windows-x64.zip` 全部解压到可写目录，双击其中的 `NikkiPet.exe`。请保留旁边的 `_internal` 文件夹。
+4. 首次启动会创建 `data`。想从桌面启动，可以创建快捷方式。
 
-1. 右键压缩包，选择「全部解压」，放到自己有写入权限的文件夹。
-2. 确认 `NikkiPet.exe` 和 `_internal` 文件夹在同一层，双击 `NikkiPet.exe`。首次启动时会自动创建 `data` 文件夹。
-3. 想从桌面启动，可以右键程序创建快捷方式。请把 EXE 留在原文件夹里。
+便携版无需 Python，程序未进行数字签名。请核对来源和完整性。合并后 ZIP 的 SHA-256 为
+
+```text
+1508f672153acbf7e15f7dd68a9bc4b05b7d56120fde2901d4d750d10f07b320
+```
+
+如果合并时提示校验失败，请重新下载完整项目到空目录。想从源码启动，请看[源码运行步骤](#从源码运行)。
 
 ## 桌面操作
 
